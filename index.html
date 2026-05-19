@@ -1,87 +1,100 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth"></html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Profil</title>
-    <link rel="stylesheet" href="style.css" />
+
+    <link rel="stylesheet" href="output.css">
 </head>
-<body>
-    <header>
-  <h1>Nama Mahasiswa</h1>
-  <nav>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-</header>
+<body class="bg-slate-800 text-gray-100">
 
-<main>
-  <section id="hero">
-    <h2>Selamat Datang di Portofolio Saya</h2>
-    <p>Software Engineer | Hacker</p>
-    <img src="data:image/jpeg;base64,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" alt="Foto Profil Saya" />
-  </section>
+  <header class="bg-slate-700 border-b border-slate-600 px-8 py-4 flex justify-between items-center sticky top-0 z-50">
+    <h1 class="text-xl font-bold text-primary">Nama Mahasiswa</h1>
+    <nav>
+      <ul class="flex gap-6 list-none">
+        <li><a href="#about" class="text-gray-300 hover:text-cyan-400 transition">About</a></li>
+        <li><a href="#projects" class="text-gray-300 hover:text-cyan-400 transition">Projects</a></li>
+        <li><a href="#contact" class="text-gray-300 hover:text-cyan-400 transition">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <article id="about">
-    <h2>Tentang Saya</h2>
-    <p>Saya adalah mahasiswa teknik informatika yang rajin belajar dan dengerin musik</p>
-  </article>
+  <main class="max-w-4xl mx-auto px-4 py-10 flex flex-col gap-10">
 
-  <section id="education">
-    <h2>Riwayat Pendidikan</h2>
-    <table border="1">
+    <!-- HERO -->
+    <section id="hero" class="bg-gradient-to-br from-slate-700 to-indigo-900 rounded-2xl p-10 flex flex-col md:flex-row items-center gap-8 border border-indigo-500">
+      <img src="data:image/jpeg;base64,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" alt="Foto Profil"
+        class="w-44 h-44 rounded-full object-cover border-4 border-cyan-400 shadow-lg shadow-cyan-900 shrink-0" />
+      <div class="flex flex-col gap-3">
+        <h2 class="text-4xl font-extrabold text-white leading-tight">Selamat Datang di <span class="text-cyan-400">Portofolio</span> Saya</h2>
+        <p class="text-purple-400 font-medium text-lg">Software Engineer | Hacker</p>
+        <p class="text-slate-300 text-sm">Mahasiswa Teknik Informatika — Universitas Islam Riau</p>
+        <div class="flex gap-3 mt-2">
+          <a href="#contact" class="bg-cyan-500 hover:bg-cyan-400 text-slate-900 font-bold px-5 py-2 rounded-lg transition">Hubungi Saya</a>
+          <a href="#about" class="border border-cyan-500 text-cyan-400 hover:bg-slate-600 font-bold px-5 py-2 rounded-lg transition">Tentang Saya</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <article id="about" class="bg-slate-700 rounded-2xl border border-slate-500 p-6">
+      <h2 class="text-2xl font-semibold text-cyan-400 mb-2">Tentang Saya</h2>
+      <p class="text-slate-300">Saya adalah mahasiswa teknik informatika yang rajin belajar dan dengerin musik</p>
+    </article>
+
+    <!-- EDUCATION -->
+    <section id="education" class="bg-slate-700 rounded-2xl border border-slate-500 p-6">
+      <h2 class="text-2xl font-semibold text-cyan-400 mb-4">Riwayat Pendidikan</h2>
+      <table class="w-full text-left border-collapse">
         <thead>
-            <tr>
-                <th>Tahun</th>
-                <th>Institusi</th>
-                <th>Jurusan</th>
-            </tr>
+          <tr class="bg-slate-600 text-purple-400">
+            <th class="border border-slate-500 px-4 py-2">Tahun</th>
+            <th class="border border-slate-500 px-4 py-2">Institusi</th>
+            <th class="border border-slate-500 px-4 py-2">Jurusan</th>
+          </tr>
         </thead>
         <tbody>
-            <tr>
-                <td>2024 - Sekarang</td>
-                <td>Universitas Islam Riau</td>
-                <td>Teknik informatika</td>
-            </tr>
-            </tbody>
-            </table>
-  </section>
-  <section id="contact">
-  <h2>Hubungi Saya</h2>
+          <tr class="hover:bg-slate-600 transition">
+            <td class="border border-slate-500 px-4 py-2 text-slate-300">2024 - Sekarang</td>
+            <td class="border border-slate-500 px-4 py-2 text-slate-300">Universitas Islam Riau</td>
+            <td class="border border-slate-500 px-4 py-2 text-slate-300">Teknik Informatika</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
 
-  <form action="" method="POST">
-    <div>
-      <label for="name">Nama Lengkap:</label>
-      <input type="text" id="name" name="name" required>
-    </div>
+    <!-- CONTACT -->
+    <section id="contact" class="bg-slate-700 rounded-2xl border border-slate-500 p-6">
+      <h2 class="text-2xl font-semibold text-cyan-400 mb-4">Hubungi Saya</h2>
+      <form action="" method="POST" class="flex flex-col gap-4">
+        <div class="flex flex-col gap-1">
+          <label for="name" class="font-medium text-slate-300">Nama Lengkap:</label>
+          <input type="text" id="name" name="name" required
+            class="bg-slate-600 border border-slate-500 rounded-lg px-3 py-2 text-white focus:outline-none focus:border-cyan-500">
+        </div>
+        <div class="flex flex-col gap-1">
+          <label for="email" class="font-medium text-slate-300">Email:</label>
+          <input type="email" id="email" name="email" placeholder="contoh@email.com" required
+            class="bg-slate-600 border border-slate-500 rounded-lg px-3 py-2 text-white focus:outline-none focus:border-cyan-500">
+        </div>
+        <div class="flex flex-col gap-1">
+          <label for="message" class="font-medium text-slate-300">Pesan:</label>
+          <textarea id="message" name="message" rows="4" required
+            class="bg-slate-600 border border-slate-500 rounded-lg px-3 py-2 text-white focus:outline-none focus:border-cyan-500"></textarea>
+        </div>
+        <button type="submit"
+          class="bg-cyan-500 hover:bg-cyan-400 text-slate-900 font-bold py-2 px-6 rounded-lg transition self-start">
+          Kirim Pesan
+        </button>
+      </form>
+    </section>
 
-    <div>
-      <label for="email">Email:</label>
-      <input 
-        type="email" 
-        id="email" 
-        name="email" 
-        placeholder="contoh@email.com" 
-        required
-      >
-    </div>
+  </main>
 
-    <div>
-      <label for="message">Pesan:</label>
-      <textarea id="message" name="message" rows="4" required></textarea>
-    </div>
+  <footer class="text-center py-6 text-slate-400 text-sm border-t border-slate-600 mt-4">
+    <p>&copy; 2024 Nama Mahasiswa. All rights reserved.</p>
+  </footer>
 
-    <button type="submit">Kirim Pesan</button>
-  </form>
-</section>
-            
-</main>
-
-<footer>
-  <p>&copy; 2024 Nama Mahasiswa. All rights reserved.</p>
-</footer>
 </body>
 </html>
